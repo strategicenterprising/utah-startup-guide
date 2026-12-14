@@ -22,4 +22,4 @@ General guidance; not legal, regulatory, licensing, tax, or financial advice. Th
 
 ## Sharing
 
-Free to share in unmodified form, with credit to the authors. To suggest corrections or ask about other uses, contact Strategic Enterprising by emailing [Paul@StrategicEnterprising.com] (mailto:Paul@StrategicEnterprising.com).
+Free to share in unmodified form, with credit to the authors. To suggest corrections or ask about other uses, contact Strategic Enterprising by emailing Paul@StrategicEnterprising.com.
